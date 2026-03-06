@@ -5,11 +5,11 @@
     "action": {
       "type": "redirect",
       "redirect": {
-        "regexSubstitution": "https://safereddit.com\\1"
+        "regexSubstitution": "https://safereddit.com/\\1"
       }
     },
     "condition": {
-      "regexFilter": "^https://[^/]*\\.reddit\\.com(/.*)?$",
+      "regexFilter": "^https://[^/]*\\.reddit\\.com/(.*)?$",
       "resourceTypes": ["main_frame"]
     }
   },
@@ -19,11 +19,11 @@
       "action": {
         "type": "redirect",
         "redirect": {
-          "regexSubstitution": "https://scribe.rip\\1"
+          "regexSubstitution": "https://scribe.rip/\\1"
         }
       },
       "condition": {
-        "regexFilter": "^https://[^/]*\\.medium\\.com(/.*)?$",
+        "regexFilter": "^https://medium\\.com/(.*)?$",
         "resourceTypes": ["main_frame"]
       }
     }
