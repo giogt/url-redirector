@@ -12,19 +12,5 @@
       "regexFilter": "^https://[^/]*\\.reddit\\.com/(.*)?$",
       "resourceTypes": ["main_frame"]
     }
-  },
-  {
-      "id": 2,
-      "priority": 1,
-      "action": {
-        "type": "redirect",
-        "redirect": {
-          "regexSubstitution": "https://scribe.rip/\\1"
-        }
-      },
-      "condition": {
-        "regexFilter": "^https://medium\\.com/(.*)?$",
-        "resourceTypes": ["main_frame"]
-      }
-    }
+  }
 ]
