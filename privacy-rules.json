@@ -5,7 +5,7 @@
     "action": {
       "type": "redirect",
       "redirect": {
-        "regexSubstitution": "https://safereddit.com/\\1"
+        "regexSubstitution": "https://redlib.tiekoetter.com/\\1"
       }
     },
     "condition": {
